@@ -1,0 +1,35 @@
+backend: ollama
+model: llama3.2
+model_path: models/llama-3.2-instruct-q4_k_m.gguf
+threads: 0
+language: de
+sample_rate: 16000
+vad_aggressiveness: 2
+silence_ms: 700
+max_segment_ms: 8000
+max_type_chars: 300
+hotword: hey computer
+confirm_enter: false
+tts_enabled: true
+tts_rate: 180
+tts_voice: null
+tts_engine: auto
+tts_piper_voice: null
+confirm_non_dictation: true
+allow_run_command: true
+max_command_chars: 200
+max_command_output_chars: 5000
+command_allowlist:
+- 'open '
+- 'osascript '
+- 'shortcuts run '
+- 'xdg-open '
+- 'echo '
+- 'say '
+- 'start '
+- ls
+- df -h
+beep_on_hotword: true
+beep_freq: 880
+beep_ms: 120
+beep_volume: 0.25

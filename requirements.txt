@@ -1,0 +1,9 @@
+faster-whisper
+webrtcvad
+sounddevice
+pynput
+pydantic
+PyYAML
+requests
+pyttsx3
+PySide6
